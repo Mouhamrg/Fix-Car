@@ -1,0 +1,16 @@
+# Dépôt Git
+.git
+
+# Fichiers secret 
+.env
+
+# Environnment virtuel
+venv/
+
+# Base de données locale
+db.sqlite3
+
+# Fichier cache python 
+__pycache__/
+*.pyc
+
