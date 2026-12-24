@@ -6,4 +6,5 @@ db.sqlite3
 staticfiles/
 venv/
 /..idea/
-data/
+data/*
+!data/.gitkeep
